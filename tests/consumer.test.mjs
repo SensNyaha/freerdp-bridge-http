@@ -16,7 +16,7 @@ import {
 } from 'node:https';
 import { createRdpBridgeHttp } from '@freerdp-bridge/http';
 import { fakeFactory, eventually } from './session-worker.mjs';
-import { createRdpTlsFixture } from './tls-fixture.mjs';
+import { createRdpTlsFixture, gitNativeOpenSsl } from './tls-fixture.mjs';
 import { listenBrowserHttp } from './browser-port.mjs';
 
 const { WebSocket, WebSocketServer } = createRequire(
@@ -664,10 +664,10 @@ test(
     const factory = fakeFactory();
     let server, bridge, socket, key;
     try {
+      const openssl =
+        process.platform === 'win32' ? await gitNativeOpenSsl() : 'openssl';
       execFileSync(
-        process.platform === 'win32'
-          ? 'C:\\Program Files\\Git\\usr\\bin\\openssl.exe'
-          : 'openssl',
+        openssl,
         [
           'req',
           '-x509',
