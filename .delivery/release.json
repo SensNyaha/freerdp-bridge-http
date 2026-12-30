@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "kind": "http",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "repository": "SensNyaha/freerdp-bridge-http",
   "upstream": {
-    "tag": "v0.9.0",
-    "commit": "880930d1cf9ffb90811ccf952a2db1ca6528a62d",
-    "acceptance": "docs/RELEASE_0_9_0.md"
+    "tag": "v0.9.1",
+    "commit": "b6f2ab475ca3eb8d82301089323692d7d9164ebf",
+    "acceptance": "docs/RELEASE_0_9_1.md"
   },
   "packages": [
     {
       "name": "@freerdp-bridge/http",
-      "version": "0.9.0",
-      "archive": "freerdp-bridge-http-0.9.0.tgz",
+      "version": "0.9.1",
+      "archive": "freerdp-bridge-http-0.9.1.tgz",
       "bytes": 9176,
-      "sha256": "d01b28e4f36840100c0f18987ebee8378d9c6345c801f08ef094685c5449ab9a",
-      "integrity": "sha512-nCZeDmI5YANWzKfbJ6fS1LIGIMsN9o4LfNMAA1pvtl9M+Gp8qWA4BVSYPmNrgtX/guCRQ5OoNWhdxwn5zGqJVA=="
+      "sha256": "333073f29415a640d660c9e9b4820e759bad5b61661c8f02cf53f6093d9bd9c1",
+      "integrity": "sha512-JZbNDZhd7kFjtCLiuQu37PdAk2Rh+/cdFilJTwVv9wfXSXmOl2SsOVglHorhq9j3b5tCd4JqwobKaleSu+QfVg=="
     }
   ],
   "sources": [
@@ -37,7 +37,7 @@
     {
       "path": "DELIVERY.md",
       "bytes": 1045,
-      "sha256": "4475ff8a24d173c6bde4206e31edcd24243187eee69c6a92946e24d47853ecaa"
+      "sha256": "687a6740e26b7a6ee7319a1d4e26e8ed20801872802b74e34cd6891cb24be0a2"
     },
     {
       "path": "LICENSE",
@@ -47,62 +47,62 @@
     {
       "path": "README.md",
       "bytes": 1512,
-      "sha256": "13b8b092b097600636c0522755e481f013bafbac152529c0ab189e167f8189a2"
+      "sha256": "faf16d2c70b06837e2ecd0f528cbf18e055fe56eefd65c48c3e775c31819f9ac"
     },
     {
       "path": "docs/FRAMEWORK_SELECTION.md",
       "bytes": 5823,
-      "sha256": "af1e7d26de75fe9801556d93cde45c1d6ea0fe75934d0d48c15d97e30371c231"
+      "sha256": "9a30253c05bb6b550fd2c5d3fc62008ca7a54e98eab44f9a3c6a3bcb7131b8c4"
     },
     {
       "path": "docs/HOST_AUTHENTICATION.md",
       "bytes": 6326,
-      "sha256": "8d390fac36b102959cc58d69fa31d832bf5a03eb8ce34dab604ccfbbbd532b7d"
+      "sha256": "1a05767862c8973e50b516b64357f8b36b2c7345a991f6ed366b382d8ae233d6"
     },
     {
       "path": "docs/ITERATION_438.md",
       "bytes": 7173,
-      "sha256": "e8db1544a82bce42780d58e222997a9728263ac4c231010a4267ef9be5bcfeab"
+      "sha256": "347431bae2390f68ee4f5e380cf2fac725aa2baced56e48596e044fa298f5683"
     },
     {
       "path": "docs/NATIVE_NPM_RUNTIME.md",
       "bytes": 13792,
-      "sha256": "bda42386325fda9a1169415823eafb9d1963affb6f371fb41e52a8b6fb0b68f2"
+      "sha256": "709642d6f92a8bdb507be4d35c144f35beb733d141aedfc6702480ff5ba20dd0"
     },
     {
       "path": "docs/NODE_HTTP_PLUGIN.md",
       "bytes": 6951,
-      "sha256": "e5ef4b029392c4bad7fab1b5ec3b0f1294ceeb2b2dc737d20683f3df67c1e62d"
+      "sha256": "166bf2fdff56862f23728993a2f1c48ab476c1a29489acd30308e365f4c11c26"
     },
     {
       "path": "docs/NODE_HTTP_USAGE.md",
       "bytes": 17219,
-      "sha256": "3a9db469544d21242995e4037d31bbc58327a25fa18deb86bdacf3705d35e662"
+      "sha256": "9ae442518c3eb4ef2b31fd3d1f2ad0d43cd7c5d7fd226bf80a00f694d12eb95d"
     },
     {
       "path": "docs/NPM_PUBLISHING.md",
-      "bytes": 21881,
-      "sha256": "b332de727de92bf09cd5f6a29df0869f3a8ef63a0b47673f4c0647686493b180"
+      "bytes": 22392,
+      "sha256": "f9444a41fcc178a8246b1c49d533321bc28cf725c2abbe02164f07c99f957ed6"
     },
     {
       "path": "docs/NPM_TRUSTED_PUBLISHING.md",
       "bytes": 11054,
-      "sha256": "dbd0cf0cc1e271e45d99be1c51d1eff7f3b3ea281d269fbfdcc82f07ae1c905b"
+      "sha256": "1d216c218b25edeb797d080ecfae8dc6819b0dd9a8a61f39642ea8ec2fa98a46"
     },
     {
       "path": "docs/RUNTIME_RECOVERY.md",
       "bytes": 58265,
-      "sha256": "f305a92d79db14a2961996b0298cb99abe69b85504e2bb2cba85b19da2452937"
+      "sha256": "a51f3f747b95c29c018553f6e6dfe628972b912a291bb52f4f3eada581429553"
     },
     {
       "path": "package-lock.json",
       "bytes": 30614,
-      "sha256": "1effa75298fdd7fc03877e273eddafbc03f5b0b76c97e209a442e7788fc40ea3"
+      "sha256": "e23cc9a48477531cadc7b3a24dc5a1f5c62fd39116b39ad1664cd1c58f366877"
     },
     {
       "path": "package.json",
       "bytes": 698,
-      "sha256": "f11a5cd939737a79a11f90a1a7cf97d762d6196cacea9c20d0bed24e6343b300"
+      "sha256": "667aa7677ff3dcd5d015792fa79580de906b817a70907a4d684ad4ba076b24ce"
     },
     {
       "path": "package/LICENSE",
@@ -117,7 +117,7 @@
     {
       "path": "package/package.json",
       "bytes": 648,
-      "sha256": "2cfda75a2358ae254e05d73a638a49bdc594f93de83692bfa6818e283724e844"
+      "sha256": "c5556d5f72d16d2300ffee49fb3485426b7fefa9a1775dc92d8f31837929e2f6"
     },
     {
       "path": "package/src/browser.ts",
